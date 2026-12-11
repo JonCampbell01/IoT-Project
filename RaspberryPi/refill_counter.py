@@ -4,7 +4,7 @@ import requests
 
 sensor = DigitalInputDevice(17)
 
-SERVER_URL = "http://"MY_IP_ADRESS"/api/water"
+SERVER_URL = "http://"MY_IP_ADDRESS"/api/water"
 
 refill_count = 0
 previous_state = sensor.value
